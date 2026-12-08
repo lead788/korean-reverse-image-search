@@ -1,0 +1,53 @@
+{
+  "name": "korean-reverse-image-search",
+  "version": "1.0.0",
+  "description": "이미지를 보내 같은 이미지·유사 이미지가 올라온 곳을 찾는 Node.js 라이브러리 | Find where the same or similar images appear by sending an image.",
+  "keywords": [
+    "korean",
+    "korea",
+    "reverse-image-search",
+    "image-origin",
+    "similar-image",
+    "이미지역검색",
+    "이미지출처",
+    "유사이미지검색",
+    "이미지도용확인",
+    "사진출처찾기",
+    "이미지로검색",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/google_lens_search?utm_source=npm&utm_medium=lib&utm_campaign=korean-reverse-image-search",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-reverse-image-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-reverse-image-search/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
