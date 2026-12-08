@@ -1,6 +1,6 @@
 {
   "name": "korean-reverse-image-search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "이미지를 보내 같은 이미지·유사 이미지가 올라온 곳을 찾는 Node.js 라이브러리 | Find where the same or similar images appear by sending an image.",
   "keywords": [
     "korean",
